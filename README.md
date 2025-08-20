@@ -1,1 +1,2 @@
 # nanoKVM-DT
+VERSION 0.0.2
